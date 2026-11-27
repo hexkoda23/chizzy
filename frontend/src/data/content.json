@@ -285,6 +285,27 @@
             "url": "https://drive.google.com/drive/folders/1tw0syUjQfCcjRMIHPaBqHR1yCgh3pdzV"
           }
         ]
+      },
+      {
+        "id": "operations-and-executive-operations",
+        "title": "Operations and executive operations ",
+        "company": "Executive operations system ",
+        "duration": "2026",
+        "tags": [
+          ""
+        ],
+        "overview": "This project involves developing a simple executive productivity and task management system designed to improve how an executive organises responsibilities, tracks commitments, manages deadlines, and follows through on assigned tasks.\nThe system combines task tracking, calendar organisation, and workflow automation to create better visibility over daily responsibilities and outstanding activities.",
+        "problem": "This project was initiated after identifying recurring productivity and operational challenges, including:\nDifficulty keeping track of assigned tasks and outstanding responsibilities.\nInconsistent follow-up on pending activities.\nLimited visibility into deadlines and progress.\nDisconnected task management and calendar scheduling.\nThe need for a more structured approach to planning and accountability.\nRather than relying solely on reminders and informal follow-ups, I set out to develop a centralised system that would make task management more organised and measurable.",
+        "approach": "The initial development includes:\nA. Task Tracking Dashboard\nA structured spreadsheet designed to monitor:\nDate\nTask description\nProgress status (Pending/Done)\nDeadline\nNext line of action\nNotes and updates\nB. Calendar Integration\nAn integration workflow designed to connect spreadsheet-based scheduling information with Google Calendar, reducing the need for repetitive manual calendar entries.\nC. Workflow Automation\nExploration and configuration of Make to facilitate information transfer between the spreadsheet and Google Calendar.\n\n",
+        "execution": [],
+        "outcome": "Although it's Still being tested, there's potential for it to be successfully linked to the calendars and whatever other task tracking app is in use.\nRegardless,\nThe intended value of the system includes:\nImproved visibility into tasks, deadlines, and outstanding responsibilities.\nBetter organisation of executive schedules and commitments.\nMore consistent follow-up and accountability.\nReduced manual work through workflow automation.\nA clearer overview of priorities and next actions.\nImproved coordination between planning and execution.\nUltimately, the goal is to move from reactive task management to a more structured and proactive approach to executive support.\n",
+        "keyInsight": "This project is currently a work in progress.\nThe initial task-tracking structure has been developed, and calendar integration and automation are being configured and tested. Further improvements will focus on refining the workflow, validating automation, and improving the system's usability.\nThis is an evolving operational solution, with further development and testing ongoing.",
+        "links": [
+          {
+            "label": "View Full Case Study",
+            "url": "https://docs.google.com/spreadsheets/d/1fB1QfVQzfk4EkZ1p9FI8-7uCIeHHOuj7uWxkcJQwynI/edit?usp=drivesdk"
+          }
+        ]
       }
     ]
   },
